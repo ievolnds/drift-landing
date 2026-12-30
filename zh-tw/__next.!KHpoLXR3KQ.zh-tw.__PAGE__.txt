@@ -1,0 +1,7 @@
+1:"$Sreact.fragment"
+2:I[4088,["149","static/chunks/149-9edb3563385acec2.js","369","static/chunks/app/(zh-tw)/zh-tw/page-9af115c8567455f4.js"],"LangSwitch"]
+3:I[7335,["149","static/chunks/149-9edb3563385acec2.js","369","static/chunks/app/(zh-tw)/zh-tw/page-9af115c8567455f4.js"],"StoreLink"]
+4:I[2361,[],"OutletBoundary"]
+5:"$Sreact.suspense"
+0:{"rsc":["$","$1","c",{"children":[["$","main",null,{"id":"top","children":[["$","div",null,{"className":"cover","style":{"backgroundImage":"url(\"/drift-landing/sea.webp\")"},"children":[["$","$L2",null,{"current":"zh-TW"}],["$","h1",null,{"children":["drift",["$","span",null,{"aria-hidden":"true","children":"."}]]}]]}],["$","div",null,{"id":"download","children":[["$","$L3",null,{"store":"apple","placement":"hero","locale":"zh-TW"}],["$","$L3",null,{"store":"google","placement":"hero","locale":"zh-TW"}]]}],["$","footer",null,{"children":[["$","nav",null,{"children":[["$","a",null,{"href":"https://ievolnds.github.io/drift-legal/privacy.html?lang=zh","children":"隱私權政策"}],["$","a",null,{"href":"https://ievolnds.github.io/drift-legal/support.html?lang=zh","children":"支援"}],["$","a",null,{"href":"mailto:howiechen.hc@gmail.com","children":"聯絡我們"}]]}],["$","small",null,{"children":"Apple 與 Apple 標誌是 Apple Inc. 在美國及其他國家或地區註冊的商標。Google Play 與 Google Play 標誌是 Google LLC 的商標。"}]]}]]}],null,["$","$L4",null,{"children":["$","$5",null,{"name":"Next.MetadataOutlet","children":"$@6"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"8yStVNYCJf3JjH4B46Ee2"}
+6:null

@@ -1,2 +1,2 @@
-:HL["/drift-landing/_next/static/css/576b20565476140e.css","style"]
-0:{"tree":{"name":"","param":null,"prefetchHints":16,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":0,"slots":null}}},"staleTime":300,"buildId":"9ZBaucVp2DgrSgS6o_lqc"}
+:HL["/drift-landing/_next/static/css/49dcadd55be49990.css","style"]
+0:{"tree":{"name":"","param":null,"prefetchHints":0,"slots":{"children":{"name":"(en)","param":null,"prefetchHints":16,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":0,"slots":null}}}}},"staleTime":300,"buildId":"8yStVNYCJf3JjH4B46Ee2"}
