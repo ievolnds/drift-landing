@@ -1,197 +1,30 @@
-/* eslint-disable @next/next/no-img-element -- pre-optimized editorial WebP assets are rendered directly */
-"use client";
-
 import { LangSwitch } from "./LangSwitch";
-import { AppScreens } from "./AppScreens";
-import { Brand, Scene } from "./Sections";
-import { ASSET_PREFIX } from "./site";
 import { StoreLink } from "./StoreLink";
-import { useReveal } from "./useReveal";
+import { ASSET_PREFIX, type Locale } from "./site";
 
-export function LandingPage() {
-  useReveal();
-
+export function LandingPage({ locale = "en" }: { locale?: Locale }) {
+  const zh = locale === "zh-TW";
+  const legal = "https://ievolnds.github.io/drift-legal/";
+  const query = zh ? "?lang=zh" : "?lang=en";
   return (
     <main id="top">
-      <nav className="nav" aria-label="Primary navigation">
-        <a href="#top" className="nav__brand"><Brand /></a>
-        <a href="#what-is-drift" className="nav__about">What is drift?</a>
-        <div className="nav__end">
-          <LangSwitch current="en" />
-          <a
-            className="nav__cta"
-            href="#download"
-          >
-            Get drift <span>↓</span>
-          </a>
-        </div>
-      </nav>
-
-      <section className="hero">
-        <img
-          className="hero__image"
-          src={`${ASSET_PREFIX}/scenes/station.webp`}
-          alt="A woman pauses on a city train platform at night"
-        />
-        <div className="hero__veil" />
-        <div className="hero__copy">
-          <p className="eyebrow" data-reveal>A quieter social app for people with taste</p>
-          <h1 data-reveal>
-            Meet people<br />
-            <em>through taste.</em>
-          </h1>
-          <p className="hero__body" data-reveal>
-            Find your kind of people through the songs, places, photographs, and
-            small details that make a city feel like yours.
-          </p>
-          <div className="store-row store-row--hero">
-            <StoreLink store="apple" placement="hero" locale="en" />
-            <StoreLink store="google" placement="hero" locale="en" />
-          </div>
-        </div>
-        <a className="hero__scroll" href="#what-is-drift">
-          <span>See how drift feels</span><i aria-hidden="true">↓</i>
-        </a>
-      </section>
-
-      <section className="statement" id="what-is-drift">
-        <div className="statement__index">01 — THE IDEA</div>
-        <p className="statement__lead" data-reveal>
-          People with taste rarely need to announce it.
-          <br />
-          <em>You recognize it in what they notice.</em>
-        </p>
-        <div className="statement__aside" data-reveal>
-          <span>Same city.</span>
-          <span>Similar sensibility.</span>
-        </div>
-      </section>
-
-      <Scene
-        image={`${ASSET_PREFIX}/scenes/rain-cafe.webp`}
-        alt="A thoughtful person sits by a rain-covered café window"
-        eyebrow="The daily feed"
-        title={<>Taste appears in<br />what you notice.</>}
-        copy="Take a photo inside drift—something from today, not an old highlight reel. See your city through people whose eye makes you pause."
-        align="left"
-        position="58% center"
-      />
-
-      <AppScreens group="moments" locale="en" />
-
-      <section className="interlude interlude--dark">
-        <div className="interlude__label">HOW IT STARTS</div>
-        <div className="interlude__words" data-reveal>
-          <span>A photograph.</span>
-          <span>A song. A place.</span>
-          <em>One small sign of taste is enough to begin.</em>
-        </div>
-      </section>
-
-      <Scene
-        image={`${ASSET_PREFIX}/scenes/after-rain.webp`}
-        alt="Two people notice the same city light after rain"
-        eyebrow="Now · one hour"
-        title={<>A song. A place.<br />A passing thought.</>}
-        copy="Share what you're listening to, where the evening took you, or a short note. It disappears in an hour—just enough time to find someone on the same wavelength."
-        align="right"
-        position="center center"
-      />
-
-      <section className="details">
-        <div className="details__intro" data-reveal>
-          <p className="eyebrow">Recognize your people</p>
-          <h2>Chemistry begins<br />with taste.</h2>
-          <p>
-            Before a long conversation, there is usually one small detail that makes
-            you wonder who noticed it too.
-          </p>
-        </div>
-        <div className="details__list">
-          <article data-reveal>
-            <span>01</span>
-            <h3>Camera-only posts</h3>
-            <p>Photographs taken today. No old archive polished for approval.</p>
-          </article>
-          <article data-reveal>
-            <span>02</span>
-            <h3>Resonate</h3>
-            <p>A quiet way to say: I noticed that too.</p>
-          </article>
-          <article data-reveal>
-            <span>03</span>
-            <h3>Say hi</h3>
-            <p>Begin with the moment that caught your attention, not a cold opening line.</p>
-          </article>
-        </div>
-      </section>
-
-      <Scene
-        image={`${ASSET_PREFIX}/scenes/bookstore.webp`}
-        alt="Two strangers exchange a glance in an independent bookstore"
-        eyebrow="Encounter · once a day"
-        title={<>A postcard before<br />a profile.</>}
-        copy="Make one postcard without knowing who will receive it. drift brings two people together; each decides privately. When both say yes, the conversation opens fully."
-        align="left"
-        position="center center"
-      />
-
-      <AppScreens group="character" locale="en" />
-
-      <section className="human-grid">
-        <div className="human-grid__photo human-grid__photo--laundromat" data-reveal>
-          <img
-            src={`${ASSET_PREFIX}/scenes/laundromat.webp`}
-            alt="Two people share a quiet late-night moment in a laundromat"
-            loading="lazy"
-          />
-        </div>
-        <div className="human-grid__copy" data-reveal>
-          <p className="eyebrow">Conversation, without the rush</p>
-          <h2>Five messages each. Then two yeses.</h2>
-          <p>
-            You each get five messages to see whether the feeling has somewhere to go.
-            Unlimited conversation begins only when both people choose it.
-          </p>
-          <blockquote>“Taste creates curiosity. Mutual choice lets it continue.”</blockquote>
-        </div>
-      </section>
-
-      <AppScreens group="conversation" locale="en" />
-
-      <section className="final-scene" id="download">
-        <img
-          className="final-scene__image"
-          src={`${ASSET_PREFIX}/scenes/cinema.webp`}
-          alt="Two strangers glance at each other outside a neighborhood cinema"
-          loading="lazy"
-        />
-        <div className="final-scene__veil" />
-        <div className="final-scene__copy" data-reveal>
-          <Brand />
-          <p className="eyebrow">Available now</p>
-          <h2>Your city already has<br />your kind of people.</h2>
-          <p>You just have to notice each other.</p>
-          <div className="store-row store-row--final">
-            <StoreLink store="apple" placement="final" locale="en" />
-            <StoreLink store="google" placement="final" locale="en" />
-          </div>
-        </div>
-      </section>
-
-      <footer className="footer">
-        <Brand dark />
-        <p>A quieter way to meet people in your city.</p>
-        <div>
-          <a href="https://ievolnds.github.io/drift-legal/privacy.html" target="_blank" rel="noopener noreferrer">Privacy</a>
-          <a href="mailto:howiechen.hc@gmail.com">Contact</a>
-          <span>© {new Date().getFullYear()} drift</span>
-        </div>
-        <small className="footer__legal">
-          Apple and the Apple logo are trademarks of Apple Inc., registered in the
-          U.S. and other countries. Google Play and the Google Play logo are trademarks
-          of Google LLC.
-        </small>
+      <div className="cover" style={{ backgroundImage: 'url("' + ASSET_PREFIX + '/sea.webp")' }}>
+        <LangSwitch current={locale} />
+        <h1>drift<span aria-hidden="true">.</span></h1>
+      </div>
+      <div id="download">
+        <StoreLink store="apple" placement="hero" locale={locale} />
+        <StoreLink store="google" placement="hero" locale={locale} />
+      </div>
+      <footer>
+        <nav>
+          <a href={legal + "privacy.html" + query}>{zh ? "隱私權政策" : "Privacy"}</a>
+          <a href={legal + "support.html" + query}>{zh ? "支援" : "Support"}</a>
+          <a href="mailto:howiechen.hc@gmail.com">{zh ? "聯絡我們" : "Contact"}</a>
+        </nav>
+        <small>{zh
+          ? "Apple 與 Apple 標誌是 Apple Inc. 在美國及其他國家或地區註冊的商標。Google Play 與 Google Play 標誌是 Google LLC 的商標。"
+          : "Apple and the Apple logo are trademarks of Apple Inc., registered in the U.S. and other countries. Google Play and the Google Play logo are trademarks of Google LLC."}</small>
       </footer>
     </main>
   );

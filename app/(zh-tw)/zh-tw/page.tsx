@@ -1,5 +1,5 @@
-import { LandingPageZhTw } from "../../LandingPageZhTw";
+import { LandingPage } from "../../LandingPage";
 
 export default function ZhTwHome() {
-  return <LandingPageZhTw />;
+  return <LandingPage locale="zh-TW" />;
 }

@@ -13,12 +13,12 @@ const APPLE_APP_ID = "id6788133398";
 
 export const STORE_URLS: Record<Locale, Record<Store, string>> = {
   en: {
-    apple: `https://apps.apple.com/us/app/drift-dting/${APPLE_APP_ID}`,
+    apple: `https://apps.apple.com/us/app/drift/${APPLE_APP_ID}`,
     google:
       "https://play.google.com/store/apps/details?id=com.howard.drift&hl=en_US&gl=US",
   },
   "zh-TW": {
-    apple: `https://apps.apple.com/tw/app/drift-dting/${APPLE_APP_ID}`,
+    apple: `https://apps.apple.com/tw/app/drift/${APPLE_APP_ID}`,
     google:
       "https://play.google.com/store/apps/details?id=com.howard.drift&hl=zh_TW&gl=TW",
   },
